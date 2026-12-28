@@ -1,31 +1,45 @@
-![logo](https://github.com/akashpandey28/akashpandey28/blob/main/banner.png)
-<h1 align="center">Hi 👋, I'm Akash Pandey</h1>
-<h3 align="center">I'm Akash Pandey, a Master's in Computer Applications Post graduate (2023), with expertise in C#, SQL, NoSQL, ReactJS, NodeJS, JavaScript, ASP.NET, .NET Core, REST APIs, Microservices, and Architecture.I'm passionate about tech and its potential to drive business impact.My experience in software development, web technologies, and database management equips me to craft innovative solutions. I'm not just a coder; I'm dedicated to leveraging technology strategically for growth and efficiency.</h3
-                                                                                                                                                                              <img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">                                                                                                                                                                                                                                                                                                                                                       
+![Akash Pandey - .NET Developer](banner.png)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=akashpandey28&label=Profile%20views&color=0e75b6&style=flat" alt="akashpandey28" /> </p>
+<h2 align="center">Hi, I'm Akash Pandey 👋</h2>
+<p align="center"><b>.NET Developer</b> · ASP.NET Core · C# · Web API · Entity Framework Core · SQL Server</p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=akashpandey28" alt="akashpandey28" /></a> </p>
-
-- 👨‍💻 All of my projects are available at [https://www.akashpandey.tech/](https://www.akashpandey.tech/)
-
-- 💬 Ask me about **C#, SQL, NoSQL, ReactJS, NodeJS, JavaScript, ASP.NET, DOT NET CORE, REST APIs, Microservices, and Architecture**
-
-- 📫 How to reach me **akashpandey.personal28@gmail.com**
-
-- 📄 Know about my experiences [https://www.akashpandey.tech/](https://www.akashpandey.tech/)
-
-- ⚡ Fun fact **I can code while listening to music, podcasts, or even the sound of rain. Just no silence!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/akash-webdev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="akash-webdev" height="30" width="40" /></a>
-<a href="https://instagram.com/_.akashpandey_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_.akashpandey_" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/akash-webdev/"><img src="https://img.shields.io/badge/LinkedIn-akash--webdev-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akashpandey.official28@gmail.com"><img src="https://img.shields.io/badge/Email-akashpandey.official28%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Location-Noida%2C%20India-2F4F4F?style=flat" alt="Noida, India" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+## About me
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=akashpandey28&show_icons=true&locale=en&layout=compact" alt="akashpandey28" /></p>
+Software Developer at **Datatec Methodex, Noida** (Aug 2024 – present, 2.5 years), building and maintaining high-traffic online recruitment and examination portals.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=akashpandey28&show_icons=true&locale=en" alt="akashpandey28" /></p>
+- Migrated modules from **ASP.NET Web Forms to ASP.NET Core MVC** using a layered Controller → Service → Repository design, dependency injection and strongly-typed ViewModels.
+- Built **RESTful Web APIs** with ASP.NET Core, **Entity Framework Core**, LINQ and **SQL Server** stored procedures, and tuned slow queries.
+- Integrated payment gateways (**CCAvenue, Cashfree, Worldline, Razorpay, HDFC OnePay**) with callbacks and server-side verification.
+- Split selected modules into small ASP.NET Core Web API services, containerised with **Docker** and routed through an **Ocelot** API gateway.
+- Built face detection and liveness checks (FaceAPI.js, Python MediaPipe) and a reusable client/server-side validation framework for multi-section application forms.
+- Hardened security with SHA-256 password hashing and secure session and cookie handling. Work in Agile/Scrum sprints with Git and code reviews.
+
+## Tech stack
+
+| Area | Skills |
+|---|---|
+| Backend | C#, ASP.NET Core (MVC, Web API), ASP.NET MVC, Web Forms, Entity Framework Core, LINQ |
+| Database | SQL Server (stored procedures, query optimisation), MySQL |
+| Frontend | JavaScript, React.js, HTML5, CSS3, responsive UI, client-side validation |
+| Architecture | REST APIs, clean / layered architecture, repository pattern, dependency injection, SOLID, microservices (basics), Ocelot API gateway |
+| Security | JWT, SHA-256 hashing, secure sessions and cookies |
+| Tools | Git / GitHub, Docker, Visual Studio, Postman, Swagger, CI/CD (concepts), AWS (fundamentals) |
+| Also | Python (basic), RAG with LangChain + Ollama |
+
+## Projects
+
+| Project | Stack | About |
+|---|---|---|
+| [RAG PDF Q&A server](https://github.com/akashpandey28/Reg_Server) | Python, FastAPI, LangChain, Weaviate, Ollama, Docker Compose | Upload PDFs and ask questions about them; answers stream from a local LLM using retrieval-augmented generation. Built with [Aditya Pandey](https://github.com/thisIsAditya). |
+| [LifestyleStore](https://github.com/akashpandey28/LifestyleStore) | PHP, MySQL, Bootstrap | E-commerce store with sign-up/login, product catalogue and cart (Internshala web development training). |
+
+## Education
+
+- **MCA** – KIET Group of Institutions (2021 – 2023)
+- **BCA** – School of Management Sciences (2018 – 2021)
