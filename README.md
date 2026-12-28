@@ -4,6 +4,7 @@
 <p align="center"><b>.NET Developer</b> · ASP.NET Core · C# · Web API · Entity Framework Core · SQL Server</p>
 
 <p align="center">
+  <a href="https://www.akashpandey.pro/"><img src="https://img.shields.io/badge/Portfolio-akashpandey.pro-512BD4?style=flat&logo=dotnet&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/akash-webdev/"><img src="https://img.shields.io/badge/LinkedIn-akash--webdev-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:akashpandey.official28@gmail.com"><img src="https://img.shields.io/badge/Email-akashpandey.official28%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Noida%2C%20India-2F4F4F?style=flat" alt="Noida, India" />
